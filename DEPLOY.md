@@ -24,36 +24,11 @@ const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_KEY';
 
 ---
 
-## 上传到 GitHub
+## 线上部署
 
-```bash
-cd 金龙一图书网站
-git init
-git add .
-git commit -m "Initial release"
-git branch -M main
-git remote add origin https://github.com/你的用户名/koreaxin-website.git
-git push -u origin main
-```
+[GitHub 仓库](https://github.com/jinlongyi2023/koreaxin-website) 的 main 分支对应 Cloudflare Pages 项目 koreaxin-website。静态站点无需构建。发布后检查 [Pages 地址](https://koreaxin-website.pages.dev) 和 [正式网站](https://koreaxin.com)。
 
-> 中文文件夹名（图书介绍、资料下载、二维码图片）在 GitHub 完全支持，无需重命名。
-
----
-
-## 部署到 Netlify
-
-1. 登录 [netlify.com](https://netlify.com)
-2. **Add new site → Import an existing project → GitHub**，选择刚才推送的仓库
-3. Build settings 全部留空（纯静态，不需要构建命令）
-4. 点击 **Deploy site**
-
-部署完成后进入 **Site settings → Domain management**：
-- 点击 **Add a domain**，输入 `koreaxin.com`
-- 按照提示在你的域名注册商处添加 DNS 记录（CNAME 或 A 记录）
-- Netlify 自动配置 HTTPS（免费）
-
----
-
+[Supabase SQL Editor](https://supabase.com/dashboard/project/vpcaowgpuwlahcvnyqyo/sql/new) 中可重复执行 supabase_setup.sql。下载按钮按点击计数，PDF 由 Pages 直接提供。匿名查询只需 filename 和 count。统计行缺失时首页隐藏次数。验证时记录两个初始值，分别下载并刷新，确认每次只有对应文件增加 1。
 ## 后续更新购买链接
 
 找到 index.html 中每本书的 `<a href="#" class="book-buy" ...>` 标签，把 `href="#"` 换成真实购买链接，并**删除** `onclick="buyPlaceholder(event)"` 属性即可。
@@ -81,10 +56,9 @@ koreaxin.com/
 │   ├── TOPIK中高级写作对策(第三版)/
 │   ├── TOPIK历年真题词汇全解(中高级)/
 │   └── ...
-├── 资料下载/                 ← 3个下载文件
+├── 资料下载/                 ← 2个下载文件
 │   ├── TOPIK大作文范例100篇-中文翻译.pdf
-│   ├── TOPIK必备词汇2017-初高中--正序版词汇表.pdf
-│   └── 写作配套资料.zip
+│   └── TOPIK必备词汇2017-初高中--正序版词汇表.pdf
 └── 二维码图片/               ← 5个平台二维码
     ├── qr-douyin.jpg
     ├── qr-xiaohongshu.jpg

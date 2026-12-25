@@ -4,18 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>金龙一 | TOPIK备考用书</title>
-    <meta name="description" content="金龙一老师，16年TOPIK备考培训经验，著有7本TOPIK畅销备考用书，覆盖词汇、语法、写作、听力阅读各专项。">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="金龙一老师，22年韩语教学经验、18年TOPIK教学经验，著有7本TOPIK畅销备考用书，覆盖词汇、语法、写作、听力阅读各专项。">
     <!-- Supabase JS SDK -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <style>
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
-            --blue:        #1A4E8C;
-            --blue-mid:    #2563EB;
-            --blue-light:  #EBF4FF;
+            --blue:        #283755;
+            --blue-mid:    #435bb2;
+            --blue-light:  #edf1fc;
             --red:         #C0392B;
             --red-light:   #FEF2F2;
             --white:       #FFFFFF;
@@ -38,7 +36,7 @@
         html { scroll-behavior: smooth; }
 
         body {
-            font-family: 'Noto Sans SC', sans-serif;
+            font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
             color: var(--text);
             background: var(--white);
             overflow-x: hidden;
@@ -60,7 +58,7 @@
             align-items: center;
             justify-content: space-between;
             padding: 0 2rem;
-            box-shadow: 0 2px 16px rgba(26,78,140,.35);
+            box-shadow: 0 1px 0 rgba(0,0,0,.12);
         }
         .nav-logo {
             color: #fff;
@@ -141,7 +139,7 @@
         }
         .section-divider {
             width: 56px; height: 4px;
-            background: linear-gradient(90deg, var(--blue), var(--red));
+            background: linear-gradient(90deg, var(--blue), #899bd0);
             border-radius: 2px;
             margin: 0 auto;
         }
@@ -149,97 +147,23 @@
         /* ════════════════════════════
            AUTHOR HERO
         ════════════════════════════ */
-        #author {
-            background: linear-gradient(145deg, #E8F0FD 0%, #F8FAFC 55%, #FDF2F2 100%);
-            padding: 5rem 1.5rem 4.5rem;
-        }
-        .author-inner {
-            max-width: 960px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            gap: 4rem;
-        }
-        .author-photo-wrap {
-            flex-shrink: 0;
-            width: 210px;
-            height: 275px;
-            border-radius: var(--radius);
-            overflow: hidden;
-            box-shadow: 0 24px 64px rgba(26,78,140,.22);
-            border: 5px solid #fff;
-        }
-        .author-photo-wrap img {
-            width: 100%; height: 100%;
-            object-fit: cover;
-            object-position: center top;
-            display: block;
-        }
-        .author-photo-placeholder {
-            width: 100%; height: 100%;
-            background: linear-gradient(135deg, var(--blue-light), var(--blue));
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            color: #fff;
-            font-size: .8rem;
-            text-align: center;
-            padding: 1rem;
-        }
-        .author-content { flex: 1; }
-        .author-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: .4rem;
-            background: var(--red);
-            color: #fff;
-            font-size: .72rem;
-            font-weight: 700;
-            padding: .28rem .85rem;
-            border-radius: 20px;
-            letter-spacing: .06em;
-            margin-bottom: 1rem;
-            text-transform: uppercase;
-        }
-        .author-name {
-            font-size: 3rem;
-            font-weight: 700;
-            color: var(--blue);
-            line-height: 1.1;
-            margin-bottom: .3rem;
-        }
-        .author-en {
-            font-size: .95rem;
-            color: var(--gray-400);
-            letter-spacing: .1em;
-            margin-bottom: 1.4rem;
-        }
-        .author-bio {
-            font-size: .97rem;
-            line-height: 1.95;
-            color: var(--gray-600);
-            margin-bottom: 1.8rem;
-            max-width: 520px;
-        }
-        .author-stats {
-            display: flex;
-            gap: 2.5rem;
-        }
-        .stat { text-align: center; }
-        .stat-num {
-            font-size: 1.9rem;
-            font-weight: 700;
-            color: var(--blue);
-            line-height: 1;
-        }
-        .stat-num span { font-size: 1.1rem; }
-        .stat-lbl {
-            font-size: .72rem;
-            color: var(--gray-500);
-            margin-top: .3rem;
-            letter-spacing: .04em;
-        }
+        #author { background: #f8f5ec; border-bottom: 1px solid #d8deeb; padding: clamp(3rem, 7vw, 6rem) 1.5rem; }
+        .profile { max-width: 960px; margin: auto; display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+        .profile-name, .career h2, .section-title { font-family: inherit; }
+        .profile-name { font-size: clamp(3.6rem, 7vw, 5.5rem); letter-spacing: .06em; line-height: 1.25; color: var(--blue); }
+        .profile-role { color: #516080; font-size: .87rem; letter-spacing: .09em; margin-bottom: .8rem; }
+        .experience { display: flex; gap: 2rem; margin-top: 1.7rem; }
+        .experience div + div { border-left: 1px solid #d7ddec; padding-left: 2rem; }
+        .experience dt { color: #516080; font-size: .85rem; }
+        .experience dd { font-size: 2.7rem; line-height: 1.25; font-weight: 600; color: var(--blue); }
+        .experience small { font: .9rem sans-serif; margin-left: .25rem; }
+        .career { border-top: 2px solid var(--blue); padding-top: .95rem; }
+        .career h2 { font-size: 1.3rem; color: var(--blue); margin-bottom: .65rem; }
+        .career ol { list-style: none; }
+        .career li { display: grid; grid-template-columns: 4rem 1fr; gap: .75rem; padding: .9rem 0; border-bottom: 1px solid #d7ddec; line-height: 1.5; }
+        .career time { font-size: 1.2rem; font-weight: 650; color: #485eac; }
+        .career a { color: var(--blue); text-underline-offset: .2em; }
+        @media (max-width: 680px) { .profile { grid-template-columns: 1fr; } }
 
         /* ════════════════════════════
            BOOKS
@@ -625,17 +549,6 @@
             .nav-links a::after { display: none; }
             .nav-toggle { display: flex; }
 
-            .author-inner {
-                flex-direction: column;
-                text-align: center;
-                gap: 2rem;
-            }
-            .author-bio { margin: 0 auto 1.5rem; }
-            .author-stats { justify-content: center; }
-            .author-photo-wrap { width: 155px; height: 200px; }
-            .author-name { font-size: 2.2rem; }
-            .author-badge { display: inline-flex; }
-
             section { padding: 3.5rem 1rem; }
             .books-grid { grid-template-columns: 1fr 1fr; gap: 1rem; }
             .book-cover { height: 175px; }
@@ -646,13 +559,38 @@
             .social-grid { gap: 1.5rem; }
             .social-qr { width: 130px; height: 130px; }
         }
+        .library { background: #f3f5fa; padding: clamp(2rem, 4vw, 4rem) 1.3rem; color: #25282c; }
+        .library-inner { max-width: 1100px; margin: auto; }
+        .library-heading { display: flex; align-items: end; justify-content: space-between; gap: 1rem; padding-bottom: 1.3rem; border-bottom: 1px solid #d4dbe8; }
+        .byline { color: #525e77; letter-spacing: .15em; font-size: .86rem; margin-bottom: .35rem; }
+        .library h2 { font-family: inherit; font-size: clamp(2rem, 4.5vw, 3.8rem); line-height: 1.2; }
+        .resource-link { color: #435bb2; font-weight: 600; text-underline-offset: .35em; }
+        .cover-wall { list-style: none; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1.6rem 1.1rem; margin-top: 1.6rem; }
+        .cover-wall a { display: grid; gap: .7rem; color: inherit; text-decoration: none; text-align: center; font-size: .85rem; font-weight: 600; }
+        .cover-wall img { box-sizing: border-box; display: block; width: 100%; height: clamp(165px,15vw,215px); object-fit: contain; padding: .5rem; filter: drop-shadow(3px 5px 3px #302a2426); transition: transform .2s; }
+        .cover-wall a:hover img, .cover-wall a:focus-visible img { transform: translateY(-4px); }
+        .cover-wall span { border-top: 3px solid #d4dbe8; padding-top: .55rem; }
+        .book-card, section[id] { scroll-margin-top: calc(var(--nav-h) + 1rem); }
+        #author { background: linear-gradient(115deg, #fff 32%, #f1f4fd 100%); }
+        .profile-name { font-weight: 650; letter-spacing: .015em; font-size: clamp(3rem,5vw,4.5rem); }
+        .profile-links { display:flex; flex-wrap:wrap; gap:.65rem 1.25rem; margin-top:1.5rem; }
+        .profile-links a { color:#4258a1; text-underline-offset:.32em; font-size:.9rem; }
+        @media(max-width:850px) {
+            .experience { gap:1rem; }
+            .experience div + div { padding-left:1rem; }
+            .experience dd { font-size:2rem; }
+        }
+        @media(max-width:680px) {
+            .cover-wall { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.1rem .8rem; }
+            .library-heading { align-items: start; flex-direction: column; }
+        }
     </style>
 </head>
 <body>
 
 <!-- ════════ NAV ════════ -->
 <nav>
-    <div class="nav-logo">金龙一 · TOPIK备考用书</div>
+    <a class="nav-logo" href="#author" style="text-decoration:none">金龙一 · TOPIK备考用书</a>
     <ul class="nav-links" id="navLinks">
         <li><a href="#author">关于作者</a></li>
         <li><a href="#downloads">资料下载</a></li>
@@ -668,29 +606,27 @@
 
 <main>
 
+
 <!-- ════════ AUTHOR ════════ -->
 <section id="author">
-    <div class="author-inner">
-        <div class="author-content">
-            <div class="author-badge">⭐ TOPIK 名师</div>
-            <h1 class="author-name">金龙一</h1>
-            <p class="author-bio">
-                有16年TOPIK考试培训经验。2008年开始从事TOPIK教学，是国内早期开展TOPIK教学的韩语老师之一，常年在各大自媒体平台分享韩语知识。
-            </p>
-            <div class="author-stats">
-                <div class="stat">
-                    <div class="stat-num">16<span>年</span></div>
-                    <div class="stat-lbl">教学经验</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-num">7<span>本</span></div>
-                    <div class="stat-lbl">畅销著作</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-num">5<span>大</span></div>
-                    <div class="stat-lbl">自媒体平台</div>
-                </div>
-            </div>
+    <div class="profile">
+        <header>
+            <p class="profile-role">韩语教师 · TOPIK 备考书作者</p>
+            <h1 class="profile-name">金龙一</h1>
+            <dl class="experience">
+                <div><dt>韩语教学经验</dt><dd>22<small>年</small></dd></div>
+                <div><dt>TOPIK 教学经验</dt><dd>18<small>年</small></dd></div>
+            </dl>
+            <div class="profile-links"><a href="#library">浏览我的书籍</a><a href="#downloads">下载配套资料</a></div>
+        </header>
+        <div class="career">
+            <h2>教学与出版</h2>
+            <ol>
+                <li><time>2004</time><span>开始在网上教韩语</span></li>
+                <li><time>2008</time><span>开始 TOPIK 教学</span></li>
+                <li><time>2016</time><span>开始编写 TOPIK 备考系列参考书</span></li>
+                <li><time>2026</time><span>创建 <a href="https://topik.cn/">TOPIK.CN</a> 备考平台</span></li>
+            </ol>
         </div>
     </div>
 </section>
@@ -709,8 +645,8 @@
             <div class="dl-item">
                 <div class="dl-icon">
                     <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2Z" fill="#1A4E8C" opacity=".18"/>
-                        <path d="M14 2V8H20M8 13H16M8 17H13" stroke="#1A4E8C" stroke-width="1.6" stroke-linecap="round"/>
+                        <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2Z" fill="#283755" opacity=".18"/>
+                        <path d="M14 2V8H20M8 13H16M8 17H13" stroke="#283755" stroke-width="1.6" stroke-linecap="round"/>
                     </svg>
                 </div>
                 <div class="dl-text">
@@ -727,8 +663,8 @@
                 <div class="dl-icon">
                     <!-- PDF icon -->
                     <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2Z" fill="#1A4E8C" opacity=".18"/>
-                        <path d="M14 2V8H20M8 13H16M8 17H13" stroke="#1A4E8C" stroke-width="1.6" stroke-linecap="round"/>
+                        <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2Z" fill="#283755" opacity=".18"/>
+                        <path d="M14 2V8H20M8 13H16M8 17H13" stroke="#283755" stroke-width="1.6" stroke-linecap="round"/>
                     </svg>
                 </div>
                 <div class="dl-text">
@@ -989,6 +925,23 @@
 </section>
 
 <!-- ════════ BOOKS ════════ -->
+    <section class="library" id="library" aria-labelledby="library-title">
+        <div class="library-inner">
+            <header class="library-heading">
+                <div><p class="byline">金龙一 著</p><h2 id="library-title">TOPIK 备考书架</h2></div>
+                <a class="resource-link" href="#downloads">配套资料下载 ↓</a>
+            </header>
+            <ul class="cover-wall">
+                <li><a href="#book-writing"><img src="图书介绍/首页书封/writing.webp" width="440" height="440" alt=""><span>TOPIK中高级写作对策（第三版）</span></a></li>
+                <li><a href="#book-vocabulary"><img src="图书介绍/首页书封/vocabulary.webp" width="300" height="350" alt=""><span>TOPIK必备单词</span></a></li>
+                <li><a href="#book-listening-reading"><img src="图书介绍/首页书封/listening-reading.webp" width="440" height="457" alt=""><span>TOPIK听力和阅读技巧（第二版）</span></a></li>
+                <li><a href="#book-grammar"><img src="图书介绍/首页书封/grammar.webp" width="403" height="480" alt=""><span>TOPIK必备语法</span></a></li>
+                <li><a href="#book-essays"><img src="图书介绍/首页书封/essays.webp" width="440" height="440" alt=""><span>TOPIK大作文范例100篇</span></a></li>
+                <li><a href="#book-exam-words-advanced"><img src="图书介绍/首页书封/exam-words-advanced.webp" width="440" height="384" alt=""><span>TOPIK历年真题词汇全解（中高级）</span></a></li>
+                <li><a href="#book-exam-words-basic"><img src="图书介绍/首页书封/exam-words-basic.webp" width="440" height="396" alt=""><span>TOPIK历年真题词汇全解（初级）</span></a></li>
+            </ul>
+        </div>
+    </section>
 <section id="books">
     <div class="container">
         <div class="section-header">
@@ -1000,7 +953,7 @@
         <div class="books-grid">
 
             <!-- 1. 写作对策 -->
-            <div class="book-card">
+            <div class="book-card" id="book-writing">
                 <div class="book-cover">
                     <img src="图书介绍/TOPIK中高级写作对策(第三版)/封面.jpg" alt="TOPIK中高级写作对策第三版">
                 </div>
@@ -1013,7 +966,7 @@
             </div>
 
             <!-- 2. 必备单词 -->
-            <div class="book-card">
+            <div class="book-card" id="book-vocabulary">
                 <div class="book-cover">
                     <img src="图书介绍/TOPIK必备单词/192211dz8s0bh8xfxfvqft.jpg" alt="TOPIK必备单词">
                 </div>
@@ -1026,7 +979,7 @@
             </div>
 
             <!-- 3. 听力阅读 -->
-            <div class="book-card">
+            <div class="book-card" id="book-listening-reading">
                 <div class="book-cover">
                     <img src="图书介绍/TOPIK听力和阅读技巧(第二版)/封面.jpg" alt="TOPIK听力和阅读技巧第二版">
                 </div>
@@ -1039,7 +992,7 @@
             </div>
 
             <!-- 4. 必备语法 -->
-            <div class="book-card">
+            <div class="book-card" id="book-grammar">
                 <div class="book-cover">
                     <img src="图书介绍/TOPIK必备语法/s33965692.jpg" alt="TOPIK必备语法">
                 </div>
@@ -1052,7 +1005,7 @@
             </div>
 
             <!-- 5. 大作文100篇 -->
-            <div class="book-card">
+            <div class="book-card" id="book-essays">
                 <div class="book-cover">
                     <img src="图书介绍/TOPIK大作文范例100篇/O1CN01eIDHLD1Tn9hiCF7yV_!!0-item_pic.jpg_Q75.jpg" alt="TOPIK大作文范例100篇">
                 </div>
@@ -1065,7 +1018,7 @@
             </div>
 
             <!-- 6. 词汇中高级 -->
-            <div class="book-card">
+            <div class="book-card" id="book-exam-words-advanced">
                 <div class="book-cover">
                     <img src="图书介绍/TOPIK历年真题词汇全解(中高级)/QQ20260423-155340.jpg" alt="TOPIK历年真题词汇全解中高级">
                 </div>
@@ -1078,7 +1031,7 @@
             </div>
 
             <!-- 7. 词汇初级 -->
-            <div class="book-card">
+            <div class="book-card" id="book-exam-words-basic">
                 <div class="book-cover">
                     <img src="图书介绍/TOPIK历年真题词汇全解(初级)/QQ20260423-155241.jpg" alt="TOPIK历年真题词汇全解初级">
                 </div>
